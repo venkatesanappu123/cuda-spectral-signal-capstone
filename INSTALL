@@ -1,0 +1,5 @@
+# Installation & Environment Setup Guide
+
+1. Verify CUDA: `nvcc --version`
+2. Build: `make clean && make build`
+3. Run: `chmod +x run.sh && ./run.sh`

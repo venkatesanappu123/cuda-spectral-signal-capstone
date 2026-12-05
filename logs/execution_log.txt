@@ -1,0 +1,25 @@
+CUDA Batch Spectral Signal Processing Execution Log
+Timestamp: Thu 03 Dec 2026 02:51:38 PM UTC
+NVIDIA L4, 560.28.03, 23034 MiB
+------------------------------------------------------------
+============================================================
+Batch ID      : batch1_256x1024
+Batch Shape   : 256 signals x 1024 samples (262144 total)
+Cutoff Ratio  : 0.2
+GPU Time      : 0.1602 ms
+Throughput    : 1636.1094 MSamples/s
+Max Rel Error : 1.1773e-06 (Verified: PASS)
+============================================================
+Batch ID      : batch2_1024x2048
+Batch Shape   : 1024 signals x 2048 samples (2097152 total)
+Cutoff Ratio  : 0.25
+GPU Time      : 0.2014 ms
+Throughput    : 10410.8018 MSamples/s
+Max Rel Error : 2.4006e-06 (Verified: PASS)
+============================================================
+Batch ID      : batch3_4096x4096
+Batch Shape   : 4096 signals x 4096 samples (16777216 total)
+Cutoff Ratio  : 0.3
+GPU Time      : 5.7282 ms
+Throughput    : 2928.9014 MSamples/s
+Max Rel Error : 4.3083e-06 (Verified: PASS)

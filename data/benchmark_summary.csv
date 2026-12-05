@@ -1,0 +1,4 @@
+Batch_ID,Num_Signals,Signal_Length,Total_Samples,Cutoff_Ratio,GPU_Time_ms,Throughput_MSamples_s,Max_Verification_Error,Status
+batch1_256x1024,256,1024,262144,0.2,0.1602,1636.1094,1.1773e-06,PASS
+batch2_1024x2048,1024,2048,2097152,0.25,0.2014,10410.8018,2.4006e-06,PASS
+batch3_4096x4096,4096,4096,16777216,0.3,5.7282,2928.9014,4.3083e-06,PASS
